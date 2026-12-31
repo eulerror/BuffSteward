@@ -1,0 +1,21 @@
+std = "lua51"
+codes = true
+max_line_length = 100
+
+-- The addon's own globals. Everything else belongs in ns.
+globals = {
+    "BuffSteward",
+    "BuffStewardDB",
+}
+
+-- What the addon uses from WoW. Look a function up before adding it here:
+-- Forever doesn't have everything Classic has.
+read_globals = {
+    "C_AddOns",
+    "CreateFrame",
+    "GetRealmName",
+    "UnitClass",
+    "UnitName",
+}
+
+files["spec"] = { std = "+busted" }
