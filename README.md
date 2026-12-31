@@ -1,6 +1,7 @@
 # BuffSteward
 
 [![Checks](https://github.com/eulerror/BuffSteward/actions/workflows/checks.yml/badge.svg?branch=main)](https://github.com/eulerror/BuffSteward/actions/workflows/checks.yml)
+[![Release](https://img.shields.io/github/v/release/eulerror/BuffSteward)](https://github.com/eulerror/BuffSteward/releases/latest)
 
 Who's missing Fortitude? Who's about to lose Kings? And why is it always the rogue?
 
