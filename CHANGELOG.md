@@ -8,9 +8,12 @@ This is a rebuild from scratch, so the numbers start over at 0.1.0. Everything u
 
 ## [Unreleased]
 
+## [0.1.0] - 2026-12-31
+
 ### Added
 
 - Your settings are saved between sessions, and the ones from the old version are kept ([#2](https://github.com/eulerror/BuffSteward/issues/2))
 - The addon loads on paladins, priests, druids and mages, and stays asleep on everyone else ([#1](https://github.com/eulerror/BuffSteward/issues/1))
 
-[Unreleased]: https://github.com/eulerror/BuffSteward/commits/main
+[Unreleased]: https://github.com/eulerror/BuffSteward/compare/v0.1.0...HEAD
+[0.1.0]: https://github.com/eulerror/BuffSteward/releases/tag/v0.1.0
