@@ -3,6 +3,8 @@
 ## Notes: See who's missing your buffs, and cast them with a click.
 ## Author: Daniel Contreras
 ## Version: 0.1.0-dev
+## SavedVariables: BuffStewardDB
 ## IconTexture: Interface\Icons\Spell_Nature_Regeneration
 
 Core\Init.lua
+Core\Settings.lua
